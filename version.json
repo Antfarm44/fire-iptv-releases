@@ -1,1 +1,1 @@
-{"versionCode": 162, "versionName": "2.0.162", "notes": "Player menu: Audio now sits above Stream Info.", "title": "Menu Order"}
+{"versionCode": 163, "versionName": "2.0.163", "notes": "Movies on Auto buffer: when a movie plays faster than the provider can send it (often 4K), playback waits at the start for a cushion big enough to play through to the end, and the watch bar stays up so you can see it load. Movies the provider keeps up with start right away.", "title": "Smart Movie Cushion"}
