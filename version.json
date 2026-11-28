@@ -1,1 +1,1 @@
-{"versionCode": 161, "versionName": "2.0.161", "notes": "Player menu: Buffer Size is now in the menu while watching; a change applies right away and to everything you watch. Menu order: Subtitles, Subtitle Size, Buffer Size, Brightness, Picture Shape, Picture, Stream Info, then Audio.", "title": "Buffer Size in the Player"}
+{"versionCode": 162, "versionName": "2.0.162", "notes": "Player menu: Audio now sits above Stream Info.", "title": "Menu Order"}
