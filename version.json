@@ -1,1 +1,1 @@
-{"versionCode": 160, "versionName": "2.0.160", "notes": "Fixes a crash when starting live TV (including when leaving a movie) in the previous version.", "title": "Live TV Crash Fix"}
+{"versionCode": 161, "versionName": "2.0.161", "notes": "Player menu: Buffer Size is now in the menu while watching; a change applies right away and to everything you watch. Menu order: Subtitles, Subtitle Size, Buffer Size, Brightness, Picture Shape, Picture, Stream Info, then Audio.", "title": "Buffer Size in the Player"}
