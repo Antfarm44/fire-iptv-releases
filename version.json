@@ -1,1 +1,1 @@
-{"versionCode": 168, "versionName": "2.0.168", "notes": "Movies start as soon as the first few seconds are loaded again (no long wait up front), and the watch bar hides normally again. The Event Log now notes each step of a movie's start, to tune the next update.", "title": "Faster Movie Starts"}
+{"versionCode": 169, "versionName": "2.0.169", "notes": "Movie and live buffering are back to how they worked before the recent buffering changes. Subtitle size, picture shape and the player menu stay.", "title": "Original Buffering Restored"}
