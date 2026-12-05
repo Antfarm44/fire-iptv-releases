@@ -1,1 +1,1 @@
-{"versionCode": 179, "versionName": "2.0.179", "notes": "Match Frame Rate fix: the TV switch now actually happens for movies whose files don't state a frame rate. The Event Log notes the measured rate and whether the TV switched.", "title": "Frame Rate Fix"}
+{"versionCode": 180, "versionName": "2.0.180", "notes": "The Event Log now notes how smoothly each movie's picture plays (frames shown and any dropped), to track down the stutter in some movies.", "title": "Smoothness Check"}
