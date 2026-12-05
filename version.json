@@ -1,1 +1,1 @@
-{"versionCode": 180, "versionName": "2.0.180", "notes": "The Event Log now notes how smoothly each movie's picture plays (frames shown and any dropped), to track down the stutter in some movies.", "title": "Smoothness Check"}
+{"versionCode": 182, "versionName": "2.0.182", "notes": "New test setting: Settings \u2192 Playback \u2192 Send Dolby Audio to the TV. Turning it off decodes Dolby sound in the app, which may stop the stutter in some movies. The Event Log notes each movie's audio.", "title": "Dolby Audio Test"}
