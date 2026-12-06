@@ -1,1 +1,1 @@
-{"versionCode": 199, "versionName": "2.0.199", "notes": "Continue Watching backgrounds are now fetched ahead of time and kept, so they show right away when you land on a card.", "title": "Faster Home Backgrounds"}
+{"versionCode": 203, "versionName": "2.0.203", "notes": "Smoother Home: the background's shading is now part of the picture (much less to draw while rows scroll), and the big title changes once you stop on a card instead of on every press.", "title": "Smoother Home"}
