@@ -1,1 +1,1 @@
-{"versionCode": 193, "versionName": "2.0.193", "notes": "Home redesigned: the Continue Watching title you're on fills the whole screen, artwork included, and changes as you move along the row. The logo is now orange Fire and white IPTV. The loading screen is just the spinner.", "title": "Home Redesign"}
+{"versionCode": 196, "versionName": "2.0.196", "notes": "Home no longer scrolls while you're on the big title or the Continue Watching row. If a title's wide artwork won't load, its poster is used as the background instead.", "title": "Home Fixes"}
