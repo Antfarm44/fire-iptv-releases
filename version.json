@@ -1,1 +1,1 @@
-{"versionCode": 196, "versionName": "2.0.196", "notes": "Home no longer scrolls while you're on the big title or the Continue Watching row. If a title's wide artwork won't load, its poster is used as the background instead.", "title": "Home Fixes"}
+{"versionCode": 197, "versionName": "2.0.197", "notes": "One press now moves below Continue Watching. Home backgrounds show the poster right away and switch to the wide artwork once it has loaded.", "title": "Home Fixes"}
