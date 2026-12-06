@@ -1,1 +1,1 @@
-{"versionCode": 187, "versionName": "2.0.187", "notes": "Play and Resume respond instantly: the player opens straight away with a loading screen (title and spinner), and the checks and loading happen there instead of before anything shows.", "title": "Instant Play"}
+{"versionCode": 193, "versionName": "2.0.193", "notes": "Home redesigned: the Continue Watching title you're on fills the whole screen, artwork included, and changes as you move along the row. The logo is now orange Fire and white IPTV. The loading screen is just the spinner.", "title": "Home Redesign"}
