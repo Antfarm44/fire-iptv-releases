@@ -1,1 +1,1 @@
-{"versionCode": 203, "versionName": "2.0.203", "notes": "Smoother Home: the background's shading is now part of the picture (much less to draw while rows scroll), and the big title changes once you stop on a card instead of on every press.", "title": "Smoother Home"}
+{"versionCode": 209, "versionName": "2.0.209", "notes": "Home's background now follows whatever you stop on: a movie's or show's artwork, or a channel's logo. Smoother scrolling up and down Home (rows are prepared ahead, and the app's pre-compiled code is refreshed for the new Home).", "title": "Smoother Home"}
