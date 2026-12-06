@@ -1,1 +1,1 @@
-{"versionCode": 197, "versionName": "2.0.197", "notes": "One press now moves below Continue Watching. Home backgrounds show the poster right away and switch to the wide artwork once it has loaded.", "title": "Home Fixes"}
+{"versionCode": 199, "versionName": "2.0.199", "notes": "Continue Watching backgrounds are now fetched ahead of time and kept, so they show right away when you land on a card.", "title": "Faster Home Backgrounds"}
