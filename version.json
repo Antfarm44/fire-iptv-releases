@@ -1,1 +1,1 @@
-{"versionCode": 209, "versionName": "2.0.209", "notes": "Home's background now follows whatever you stop on: a movie's or show's artwork, or a channel's logo. Smoother scrolling up and down Home (rows are prepared ahead, and the app's pre-compiled code is refreshed for the new Home).", "title": "Smoother Home"}
+{"versionCode": 210, "versionName": "2.0.210", "notes": "When the provider refuses a request, the Event Log now records what the provider said and which server answered.", "title": "Provider Error Details"}
