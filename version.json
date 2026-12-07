@@ -1,1 +1,1 @@
-{"versionCode": 210, "versionName": "2.0.210", "notes": "When the provider refuses a request, the Event Log now records what the provider said and which server answered.", "title": "Provider Error Details"}
+{"versionCode": 212, "versionName": "2.0.212", "notes": "When the provider refuses this TV outright, the app checks whether the TV was given the wrong address for the provider, switches to the right one if so, and notes both in the Event Log.", "title": "Provider Address Check"}
