@@ -1,1 +1,1 @@
-{"versionCode": 217, "versionName": "2.0.217", "notes": "More posters kept in memory, so scrolling back up Home doesn't reload them. The Event Log's smoothness line now notes where pictures came from. Fixes a rare playback read error after jumping in a movie.", "title": "Smoother Home Scrolling"}
+{"versionCode": 218, "versionName": "2.0.218", "notes": "Turning the TV off or leaving the app now pauses a movie or episode (and stops live TV), so the sound no longer keeps playing.", "title": "Pause When TV Turns Off"}
