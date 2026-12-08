@@ -1,1 +1,1 @@
-{"versionCode": 213, "versionName": "2.0.213", "notes": "The Event Log now notes this TV's internet address whenever the VPN connects.", "title": "Connection Details"}
+{"versionCode": 215, "versionName": "2.0.215", "notes": "Smoother menus: background work now waits until you stop pressing buttons and runs at low priority; movie and series pages open from what's saved on the TV; movies start without re-asking the provider for details; the poster cache no longer scans the USB drive at every start.", "title": "Smoother Menus"}
