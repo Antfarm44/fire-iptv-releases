@@ -1,1 +1,1 @@
-{"versionCode": 212, "versionName": "2.0.212", "notes": "When the provider refuses this TV outright, the app checks whether the TV was given the wrong address for the provider, switches to the right one if so, and notes both in the Event Log.", "title": "Provider Address Check"}
+{"versionCode": 213, "versionName": "2.0.213", "notes": "The Event Log now notes this TV's internet address whenever the VPN connects.", "title": "Connection Details"}
