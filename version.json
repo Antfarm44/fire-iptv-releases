@@ -1,1 +1,1 @@
-{"versionCode": 218, "versionName": "2.0.218", "notes": "Turning the TV off or leaving the app now pauses a movie or episode (and stops live TV), so the sound no longer keeps playing.", "title": "Pause When TV Turns Off"}
+{"versionCode": 219, "versionName": "2.0.219", "notes": "Live TV: after a freeze, waits for 8 seconds of video before playing again, so a slow stretch is one pause instead of many. The Event Log notes which channel froze and how fast video was arriving.", "title": "Steadier Live TV"}
